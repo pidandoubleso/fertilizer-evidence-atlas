@@ -1,0 +1,328 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="迪斯科肥料五大增效技术的可复现 OpenAlex 文献证据图谱与交互式文献库。">
+  <meta name="theme-color" content="#173f31">
+  <title>肥料增效技术文献证据图谱 · AI4S</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/styles.css">
+  <script src="data/library.js" defer></script>
+  <script src="assets/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+
+  <header class="hero" id="top">
+    <div class="hero-contours" aria-hidden="true"></div>
+    <nav class="topbar shell" aria-label="主导航">
+      <a class="brand" href="#top" aria-label="返回页面顶部">
+        <span class="brand-mark" aria-hidden="true">FE</span>
+        <span>
+          <strong>Fertilizer Evidence Atlas</strong>
+          <small>AI4S · 文献证据图谱</small>
+        </span>
+      </a>
+      <div class="nav-links">
+        <a href="#overview">概览</a>
+        <a href="#landscape">图谱</a>
+        <a href="#library">文献库</a>
+        <a href="#methods">方法</a>
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="切换明暗主题">◐</button>
+      </div>
+    </nav>
+
+    <div class="hero-inner shell">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> OPENALEX · 2010—2026 · 可复现证据检索</p>
+        <h1>把五种行业技术语言，<br>翻译成一张<span>可核验的文献地图。</span></h1>
+        <p class="hero-lead" id="heroLead">面向肥料增效研究的 AI4S 数据分析与可视化项目：从公开学术元数据出发，建立文献库、计算文献学指标，并保留每一步的研究判断。</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#library">进入可检索文献库</a>
+          <a class="button button-quiet" href="#methods">查看工作流与质量检查</a>
+        </div>
+      </div>
+      <aside class="hero-note" aria-label="研究边界说明">
+        <span class="note-index">01 / 研究边界</span>
+        <h2>技术名称是检索透镜，<br>不是功效结论。</h2>
+        <p>“多维养分融合”“双重螯合”等属于企业技术表述。本项目将它们映射到可检索的学术代理概念，分析的是文献格局，不据此证明某款商品的田间效果。</p>
+        <div class="note-rule"></div>
+        <p class="note-meta" id="snapshotMeta">数据快照载入中…</p>
+      </aside>
+    </div>
+
+    <div class="hero-stats shell" id="heroStats" aria-label="文献库核心统计"></div>
+  </header>
+
+  <main id="main">
+    <section class="section shell reveal" id="overview">
+      <div class="section-heading">
+        <div>
+          <p class="section-kicker">01 · Landscape</p>
+          <h2>五条研究透镜，回答五个不同问题</h2>
+        </div>
+        <p class="section-intro">每个技术名称都对应四个英文检索式，并明确区分“直接命中”与“机制背景”。点击任一透镜可把它带入下方文献库筛选。</p>
+      </div>
+
+      <div class="insight-band" id="insightBand" aria-live="polite"></div>
+      <div class="category-grid" id="categoryGrid"></div>
+    </section>
+
+    <section class="section section-tint" id="landscape">
+      <div class="shell">
+        <div class="section-heading">
+          <div>
+            <p class="section-kicker">02 · Evidence Map</p>
+            <h2>文献如何随时间、影响与来源分布</h2>
+          </div>
+          <p class="section-intro">图表使用每篇文献的唯一“主技术透镜”避免重复计数；技术透镜卡片与文献库则保留交叉标签。引文速度仅作年龄校正后的描述性指标。</p>
+        </div>
+
+        <article class="panel panel-wide reveal">
+          <div class="panel-heading">
+            <div>
+              <p class="panel-label">PUBLICATION DYNAMICS</p>
+              <h3>近 12 年样本中的主透镜构成</h3>
+            </div>
+            <p>堆叠高度为该年进入样本的唯一文献数；年份只展示样本覆盖期。</p>
+          </div>
+          <div id="trendLegend" class="legend" aria-label="技术颜色图例"></div>
+          <div id="trendChart" class="chart-frame" role="img" aria-label="近十二年五类技术的年度文献堆叠柱图"></div>
+        </article>
+
+        <div class="analysis-grid">
+          <article class="panel reveal">
+            <div class="panel-heading compact">
+              <div>
+                <p class="panel-label">CITATION VELOCITY</p>
+                <h3>各透镜的引文速度中位数</h3>
+              </div>
+            </div>
+            <p class="panel-note">篇均年引文 = 被引次数 ÷ 发表至快照年的年数。它缓解但不能消除论文年龄优势。</p>
+            <div id="velocityChart" class="chart-frame short" role="img" aria-label="五类技术引文速度中位数的横向点图"></div>
+          </article>
+
+          <article class="panel reveal">
+            <div class="panel-heading compact">
+              <div>
+                <p class="panel-label">OPEN ACCESS</p>
+                <h3>开放获取文献占比</h3>
+              </div>
+            </div>
+            <p class="panel-note">依据 OpenAlex 的 <code>is_oa</code> 字段；开放获取不等于链接到可下载 PDF。</p>
+            <div id="oaChart" class="segmented-chart" aria-label="五类技术的开放获取占比"></div>
+          </article>
+        </div>
+
+        <div class="analysis-grid analysis-grid-asym">
+          <article class="panel reveal">
+            <div class="panel-heading compact">
+              <div>
+                <p class="panel-label">VENUE LANDSCAPE</p>
+                <h3>样本中的主要期刊</h3>
+              </div>
+            </div>
+            <p class="panel-note">按唯一文献数排序，显示出现次数最多的 8 个来源；期刊计数受检索式影响。</p>
+            <div id="venueChart" class="venue-chart"></div>
+          </article>
+
+          <article class="panel reveal">
+            <div class="panel-heading compact">
+              <div>
+                <p class="panel-label">TOPIC MATRIX</p>
+                <h3>高频 OpenAlex 主题 × 主透镜</h3>
+              </div>
+            </div>
+            <p class="panel-note">单元格为一篇文献的主透镜与该主题同时出现的数量；只统计每条记录的前五个 OpenAlex 主题。</p>
+            <div id="topicMatrix" class="matrix-wrap"></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section shell" id="library">
+      <div class="section-heading">
+        <div>
+          <p class="section-kicker">03 · Literature Library</p>
+          <h2>检索、筛选并使用你的文献库</h2>
+        </div>
+        <p class="section-intro">每条记录保留 OpenAlex ID、DOI、主/交叉透镜、证据接近度、引文指标与来源检索式。可在线筛选，也可下载 CSV、BibTeX 或 RIS。</p>
+      </div>
+
+      <div class="library-tools">
+        <label class="search-box">
+          <span>搜索题名、作者、期刊、主题或 DOI</span>
+          <input id="searchInput" type="search" placeholder="例如：controlled release urea" autocomplete="off">
+        </label>
+        <label>
+          <span>技术透镜</span>
+          <select id="categoryFilter"></select>
+        </label>
+        <label>
+          <span>证据接近度</span>
+          <select id="fitFilter">
+            <option value="all">全部</option>
+            <option value="core">直接主题命中</option>
+            <option value="mechanism">机制背景</option>
+          </select>
+        </label>
+        <label>
+          <span>排序</span>
+          <select id="sortSelect">
+            <option value="citations">被引次数：高到低</option>
+            <option value="velocity">引文速度：高到低</option>
+            <option value="year">发表年份：新到旧</option>
+            <option value="title">题名：A—Z</option>
+          </select>
+        </label>
+        <label class="check-control">
+          <input id="oaFilter" type="checkbox">
+          <span>仅看开放获取</span>
+        </label>
+      </div>
+
+      <div class="library-summary">
+        <div>
+          <strong id="resultCount">0</strong>
+          <span>篇匹配文献</span>
+          <p id="activeFilterText">当前显示全部样本。</p>
+        </div>
+        <div class="download-actions">
+          <a href="downloads/literature-library.csv">CSV</a>
+          <a href="downloads/literature-library.bib">BibTeX</a>
+          <a href="downloads/literature-library.ris">RIS</a>
+          <button id="resetFilters" type="button">清除筛选</button>
+        </div>
+      </div>
+
+      <div class="work-list" id="workList" aria-live="polite"></div>
+      <div class="load-more-wrap">
+        <button class="button button-primary" id="loadMore" type="button">加载更多文献</button>
+        <p id="paginationStatus"></p>
+      </div>
+    </section>
+
+    <section class="section section-dark" id="methods">
+      <div class="shell">
+        <div class="section-heading heading-dark">
+          <div>
+            <p class="section-kicker">04 · Reproducible Workflow</p>
+            <h2>先沉淀 SKILL，再让工作流完成分析</h2>
+          </div>
+          <p class="section-intro">项目把研究边界、输入规范、分类规则、指标公式、质检门槛和输出格式写入自建 SKILL；网页只是这条可复用流水线的最终表现层。</p>
+        </div>
+
+        <div class="workflow-steps">
+          <article>
+            <span>01</span>
+            <h3>定义检索透镜</h3>
+            <p>五个企业技术名称分别转换为可解释的学术代理概念，并预先写明包含与排除边界。</p>
+          </article>
+          <article>
+            <span>02</span>
+            <h3>获取真实记录</h3>
+            <p>通过 OpenAlex Works API 拉取 20 个标题/摘要检索式，保存原始快照、总数与抓取数。</p>
+          </article>
+          <article>
+            <span>03</span>
+            <h3>标准化与分析</h3>
+            <p>按 OpenAlex ID 去重，保留交叉标签和相关性来源，计算 OA、引文速度、期刊与主题矩阵。</p>
+          </article>
+          <article>
+            <span>04</span>
+            <h3>质检后发布</h3>
+            <p>检查唯一性、年份、DOI、空检索、隐藏摘要与数据哈希；通过后生成静态站点供 GitHub Pages 部署。</p>
+          </article>
+        </div>
+
+        <div class="method-grid">
+          <article class="method-card">
+            <p class="panel-label">SCOPE</p>
+            <h3>纳入与排除</h3>
+            <ul>
+              <li>来源：OpenAlex Works API</li>
+              <li>时间：2010-01-01 至 2026-12-31</li>
+              <li>类型：期刊论文与综述</li>
+              <li>每个检索式按相关性取前 30 条</li>
+              <li>撤稿记录在最终语料中剔除</li>
+            </ul>
+          </article>
+          <article class="method-card">
+            <p class="panel-label">CLASSIFICATION</p>
+            <h3>多标签与主透镜</h3>
+            <ul>
+              <li>作品进入所有命中检索式的技术透镜</li>
+              <li>主透镜取最高 OpenAlex 相关性分数</li>
+              <li>同分时按预设技术顺序决定</li>
+              <li>“直接/机制”表示检索代理接近度</li>
+              <li>不等同于 GRADE 或论文质量评级</li>
+            </ul>
+          </article>
+          <article class="method-card">
+            <p class="panel-label">REPRODUCIBILITY</p>
+            <h3>可复现资产</h3>
+            <ul>
+              <li>自建 SKILL 与可执行工作流脚本</li>
+              <li>分类配置、原始快照与处理后数据</li>
+              <li>质量报告和 SHA-256 哈希</li>
+              <li>CSV / BibTeX / RIS 引文导出</li>
+              <li>GitHub Pages 自动部署工作流</li>
+            </ul>
+          </article>
+        </div>
+
+        <article class="query-panel">
+          <div class="panel-heading">
+            <div>
+              <p class="panel-label">SEARCH REGISTER</p>
+              <h3>完整检索登记表</h3>
+            </div>
+            <p>“总命中”是 OpenAlex 报告的全库命中数；“抓取”是本项目设定的 Top-N 样本量；“唯一入样”是去重且排除撤稿后的条数。</p>
+          </div>
+          <div class="table-responsive">
+            <table class="query-table" id="queryTable">
+              <thead>
+                <tr>
+                  <th>技术透镜</th>
+                  <th>角色</th>
+                  <th>英文检索式</th>
+                  <th class="num">总命中</th>
+                  <th class="num">抓取</th>
+                  <th class="num">唯一入样</th>
+                </tr>
+              </thead>
+              <tbody></tbody>
+            </table>
+          </div>
+        </article>
+
+        <div class="limitations">
+          <div>
+            <p class="panel-label">INTERPRETATION GUARDRAILS</p>
+            <h3>使用结果时请保留三条限制</h3>
+          </div>
+          <ol>
+            <li><strong>这是文献景观样本。</strong> 每式 Top-N 使数量受检索配置影响，不能解释为完整领域的真实占比。</li>
+            <li><strong>代理概念不等于企业配方证据。</strong> “双重螯合”“多氮合一”尚无与本项目一一对应的统一学术术语，结果只能支撑相邻文献理解。</li>
+            <li><strong>引文与 OA 都是背景指标。</strong> 引文受年龄、学科与期刊影响；OA 状态也不能替代对全文质量与研究设计的评价。</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="shell footer-inner">
+      <div>
+        <strong>Fertilizer Evidence Atlas</strong>
+        <p>面向真实科研需求的 AI4S 数据分析与可视化作业项目。</p>
+      </div>
+      <div class="footer-right">
+        <p>数据源：OpenAlex · 文献元数据遵循来源条款</p>
+        <a href="#top">回到顶部 ↑</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

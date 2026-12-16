@@ -1,0 +1,55 @@
+{
+    "generatedAt":  "2026-12-16T12:04:48.0409295Z",
+    "status":  "passed",
+    "gates":  {
+                  "corpusNotEmpty":  true,
+                  "openAlexIdsUnique":  true,
+                  "doisUnique":  true,
+                  "titlesPresent":  true,
+                  "yearsInWindow":  true,
+                  "retractedExcluded":  true,
+                  "doisWellFormed":  true,
+                  "everyQueryReturnedResults":  true,
+                  "manifestHashMatches":  true,
+                  "dashboardContainsEveryWork":  true
+              },
+    "summary":  {
+                    "works":  502,
+                    "rawRecords":  526,
+                    "duplicatesRemoved":  24,
+                    "retractedExcluded":  0,
+                    "duplicateOpenAlexIds":  0,
+                    "duplicateDois":  0,
+                    "malformedDois":  0,
+                    "missingTitles":  0,
+                    "invalidYears":  0,
+                    "emptyQueries":  0
+                },
+    "issues":  {
+                   "duplicateIds":  [
+
+                                    ],
+                   "duplicateDois":  [
+
+                                     ],
+                   "malformedDois":  [
+
+                                     ],
+                   "emptyQueries":  [
+
+                                    ],
+                   "missingDashboardIds":  [
+
+                                           ]
+               },
+    "hashes":  {
+                   "rawSnapshotSha256":  "bc8aae11655b7f72b6b5311e399128bdce8490d7b354d7a4bae7ba1957fce276",
+                   "processedWorksSha256":  "4fbe6652d27a6a229918a61b05c1a0d6660903d2659c918ce1e573fd74004650",
+                   "taxonomySha256":  "fa12eb2f6ea68fb2f72fd35a04c12f19140903496229b881fed552c492d7aff5",
+                   "dashboardDataSha256":  "4b18f902a96cde140d7217c959d3c317e697e765dafef8ff5edca662d339a9ae",
+                   "hashAlgorithm":  "SHA-256"
+               },
+    "gateDefinitions":  {
+
+                        }
+}

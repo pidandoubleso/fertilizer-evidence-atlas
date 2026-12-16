@@ -1,0 +1,38 @@
+{
+    "skillName":  "fertilizer-evidence-atlas",
+    "skillPath":  ".agent/skills/fertilizer-evidence-atlas/SKILL.md",
+    "invokedAt":  "2026-12-16T12:04:46.9064533Z",
+    "mode":  "analyze_snapshot",
+    "projectRoot":  "C:\\Users\\dell\\Documents\\Codex\\2026-12-16\\new-chat\\outputs\\fertilizer-evidence-atlas",
+    "inputSource":  "data/raw/openalex-corpus.json",
+    "perPage":  30,
+    "queryCount":  20,
+    "queryTexts":  [
+                       "balanced fertilization nutrient use efficiency",
+                       "multi-nutrient fertilizer crop yield",
+                       "NPK micronutrient fertilizer nutrient synergy",
+                       "integrated nutrient management soil fertility",
+                       "mixed nitrogen sources ammonium nitrate ratio",
+                       "ammonium nitrate nutrition crop nitrogen use efficiency",
+                       "urea ammonium nitrate fertilizer crop yield",
+                       "enhanced efficiency nitrogen fertilizer nitrification inhibitor",
+                       "micronutrient fertilization zinc iron biofortification",
+                       "secondary and micronutrient fertilizer crop nutrient interaction",
+                       "boron zinc iron manganese interaction plant nutrition",
+                       "soil micronutrient availability fertilizer uptake",
+                       "chelated micronutrient fertilizer iron zinc",
+                       "EDDHA iron chelate fertilizer",
+                       "amino acid chelated fertilizer micronutrient",
+                       "organic ligand complexation micronutrient bioavailability soil",
+                       "controlled release fertilizer nutrient release kinetics",
+                       "polymer coated slow release fertilizer urea",
+                       "water soluble controlled release nitrogen fertilizer",
+                       "urease nitrification inhibitor fertilizer release"
+                   ],
+    "outputs":  [
+                    "C:\\Users\\dell\\Documents\\Codex\\2026-12-16\\new-chat\\outputs\\fertilizer-evidence-atlas\\data\\processed\\works.json",
+                    "C:\\Users\\dell\\Documents\\Codex\\2026-12-16\\new-chat\\outputs\\fertilizer-evidence-atlas\\data\\processed\\analysis.json",
+                    "C:\\Users\\dell\\Documents\\Codex\\2026-12-16\\new-chat\\outputs\\fertilizer-evidence-atlas\\data\\processed\\quality-report.json",
+                    "C:\\Users\\dell\\Documents\\Codex\\2026-12-16\\new-chat\\outputs\\fertilizer-evidence-atlas\\data\\processed\\invocation.json"
+                ]
+}

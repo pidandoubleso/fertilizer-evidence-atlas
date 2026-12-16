@@ -1,0 +1,6 @@
+.DS_Store
+Thumbs.db
+*.log
+.edge-cache/
+__pycache__/
+.env

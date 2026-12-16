@@ -1,0 +1,853 @@
+{
+    "generatedAt":  "2026-12-16T12:04:46.7980092Z",
+    "snapshotDate":  "2026-12-16",
+    "snapshotYear":  2026,
+    "corpus":  {
+                   "workCount":  502,
+                   "rawRecordCount":  526,
+                   "duplicateRecordsRemoved":  24,
+                   "retractedExcluded":  0,
+                   "queryCount":  20,
+                   "venueCount":  298,
+                   "minPublicationYear":  2010,
+                   "maxPublicationYear":  2026,
+                   "openAccessCount":  297,
+                   "openAccessShare":  59.2,
+                   "reviewCount":  41,
+                   "articleCount":  461,
+                   "coreFitCount":  383,
+                   "mechanismFitCount":  119,
+                   "totalCitations":  21586,
+                   "medianCitations":  12,
+                   "medianCitationVelocity":  2,
+                   "meanAuthors":  4.9
+               },
+    "categories":  [
+                       {
+                           "id":  "multi-nutrient",
+                           "name":  "多维养分融合技术",
+                           "shortName":  "多维养分融合",
+                           "englishName":  "Multi-nutrient integration",
+                           "color":  "#24806b",
+                           "definition":  "以作物养分需求为中心，研究大量、中量与微量元素的平衡配置、复合供给及综合养分管理。",
+                           "boundary":  "不以氮源形态或单一微量元素螯合为核心；这些内容分别归入多氮、中微与螯合透镜。",
+                           "matchedCount":  94,
+                           "primaryCount":  94,
+                           "coreMatchedCount":  64,
+                           "mechanismOnlyMatchedCount":  30,
+                           "openAccessCount":  64,
+                           "openAccessShare":  68.1,
+                           "totalCitations":  2823,
+                           "medianCitationVelocity":  1,
+                           "medianPublicationYear":  2019
+                       },
+                       {
+                           "id":  "multi-nitrogen",
+                           "name":  "多氮合一协同技术",
+                           "shortName":  "多氮合一协同",
+                           "englishName":  "Multi-nitrogen synergy",
+                           "color":  "#2f6fa3",
+                           "definition":  "研究不同氮形态与供氮模式的配合，包括铵态氮、硝态氮、酰胺态氮及其比例、转运吸收和利用效率。",
+                           "boundary":  "仅以总施氮量评价效果的研究不算直接命中；增强效率氮肥机制作为相邻证据单列。",
+                           "matchedCount":  115,
+                           "primaryCount":  114,
+                           "coreMatchedCount":  85,
+                           "mechanismOnlyMatchedCount":  30,
+                           "openAccessCount":  68,
+                           "openAccessShare":  59.1,
+                           "totalCitations":  4675,
+                           "medianCitationVelocity":  2.59,
+                           "medianPublicationYear":  2021
+                       },
+                       {
+                           "id":  "secondary-micronutrient",
+                           "name":  "中微元素协同技术",
+                           "shortName":  "中微元素协同",
+                           "englishName":  "Secondary and micronutrient synergy",
+                           "color":  "#b88016",
+                           "definition":  "研究钙、镁、硫等中量元素与铁、锌、硼、锰等微量元素的供给、吸收、拮抗、互补及生物强化。",
+                           "boundary":  "以有机配体或螯合态稳定性为核心的研究归入双重螯合透镜。",
+                           "matchedCount":  95,
+                           "primaryCount":  94,
+                           "coreMatchedCount":  65,
+                           "mechanismOnlyMatchedCount":  30,
+                           "openAccessCount":  60,
+                           "openAccessShare":  63.2,
+                           "totalCitations":  4144,
+                           "medianCitationVelocity":  1.83,
+                           "medianPublicationYear":  2020
+                       },
+                       {
+                           "id":  "dual-chelation",
+                           "name":  "双重螯合增效技术",
+                           "shortName":  "双重螯合增效",
+                           "englishName":  "Chelation-enhanced nutrition",
+                           "color":  "#8a4e86",
+                           "definition":  "研究金属营养元素与有机配体形成的螯合物、稳定性、有效性及向作物转运，包括合成与天然配体。",
+                           "boundary":  "“双重螯合”未见统一学术定义；本透镜以螯合肥料、铁螯合物和氨基酸螯合等可检索概念为代理，不假定企业配方包含两种特定配体。",
+                           "matchedCount":  89,
+                           "primaryCount":  88,
+                           "coreMatchedCount":  83,
+                           "mechanismOnlyMatchedCount":  6,
+                           "openAccessCount":  55,
+                           "openAccessShare":  61.8,
+                           "totalCitations":  2079,
+                           "medianCitationVelocity":  0.81,
+                           "medianPublicationYear":  2022
+                       },
+                       {
+                           "id":  "controlled-release",
+                           "name":  "速效长效增效技术",
+                           "shortName":  "速效长效增效",
+                           "englishName":  "Fast-plus-slow nutrient supply",
+                           "color":  "#c65336",
+                           "definition":  "研究速效养分与缓控释、包膜或抑制剂调控的持续供肥相结合，关注释放动力学、养分同步与利用效率。",
+                           "boundary":  "“速效+长效”的商业表述被映射为控释/缓释、水溶性与增强效率氮肥文献；不能据此判断某具体产品同时具备这些释放特性。",
+                           "matchedCount":  117,
+                           "primaryCount":  112,
+                           "coreMatchedCount":  88,
+                           "mechanismOnlyMatchedCount":  29,
+                           "openAccessCount":  52,
+                           "openAccessShare":  44.4,
+                           "totalCitations":  9049,
+                           "medianCitationVelocity":  5.08,
+                           "medianPublicationYear":  2019
+                       }
+                   ],
+    "publicationTrend":  [
+                             {
+                                 "year":  2010,
+                                 "values":  {
+                                                "multi-nutrient":  5,
+                                                "multi-nitrogen":  4,
+                                                "secondary-micronutrient":  2,
+                                                "dual-chelation":  1,
+                                                "controlled-release":  4
+                                            }
+                             },
+                             {
+                                 "year":  2011,
+                                 "values":  {
+                                                "multi-nutrient":  3,
+                                                "multi-nitrogen":  0,
+                                                "secondary-micronutrient":  1,
+                                                "dual-chelation":  1,
+                                                "controlled-release":  2
+                                            }
+                             },
+                             {
+                                 "year":  2012,
+                                 "values":  {
+                                                "multi-nutrient":  6,
+                                                "multi-nitrogen":  3,
+                                                "secondary-micronutrient":  4,
+                                                "dual-chelation":  6,
+                                                "controlled-release":  5
+                                            }
+                             },
+                             {
+                                 "year":  2013,
+                                 "values":  {
+                                                "multi-nutrient":  6,
+                                                "multi-nitrogen":  4,
+                                                "secondary-micronutrient":  4,
+                                                "dual-chelation":  2,
+                                                "controlled-release":  3
+                                            }
+                             },
+                             {
+                                 "year":  2014,
+                                 "values":  {
+                                                "multi-nutrient":  6,
+                                                "multi-nitrogen":  3,
+                                                "secondary-micronutrient":  2,
+                                                "dual-chelation":  4,
+                                                "controlled-release":  9
+                                            }
+                             },
+                             {
+                                 "year":  2015,
+                                 "values":  {
+                                                "multi-nutrient":  5,
+                                                "multi-nitrogen":  3,
+                                                "secondary-micronutrient":  6,
+                                                "dual-chelation":  3,
+                                                "controlled-release":  7
+                                            }
+                             },
+                             {
+                                 "year":  2016,
+                                 "values":  {
+                                                "multi-nutrient":  4,
+                                                "multi-nitrogen":  4,
+                                                "secondary-micronutrient":  4,
+                                                "dual-chelation":  4,
+                                                "controlled-release":  8
+                                            }
+                             },
+                             {
+                                 "year":  2017,
+                                 "values":  {
+                                                "multi-nutrient":  1,
+                                                "multi-nitrogen":  9,
+                                                "secondary-micronutrient":  7,
+                                                "dual-chelation":  3,
+                                                "controlled-release":  6
+                                            }
+                             },
+                             {
+                                 "year":  2018,
+                                 "values":  {
+                                                "multi-nutrient":  7,
+                                                "multi-nitrogen":  1,
+                                                "secondary-micronutrient":  7,
+                                                "dual-chelation":  4,
+                                                "controlled-release":  8
+                                            }
+                             },
+                             {
+                                 "year":  2019,
+                                 "values":  {
+                                                "multi-nutrient":  4,
+                                                "multi-nitrogen":  8,
+                                                "secondary-micronutrient":  6,
+                                                "dual-chelation":  3,
+                                                "controlled-release":  7
+                                            }
+                             },
+                             {
+                                 "year":  2020,
+                                 "values":  {
+                                                "multi-nutrient":  3,
+                                                "multi-nitrogen":  14,
+                                                "secondary-micronutrient":  9,
+                                                "dual-chelation":  4,
+                                                "controlled-release":  13
+                                            }
+                             },
+                             {
+                                 "year":  2021,
+                                 "values":  {
+                                                "multi-nutrient":  4,
+                                                "multi-nitrogen":  9,
+                                                "secondary-micronutrient":  9,
+                                                "dual-chelation":  7,
+                                                "controlled-release":  8
+                                            }
+                             },
+                             {
+                                 "year":  2022,
+                                 "values":  {
+                                                "multi-nutrient":  7,
+                                                "multi-nitrogen":  9,
+                                                "secondary-micronutrient":  2,
+                                                "dual-chelation":  4,
+                                                "controlled-release":  8
+                                            }
+                             },
+                             {
+                                 "year":  2023,
+                                 "values":  {
+                                                "multi-nutrient":  3,
+                                                "multi-nitrogen":  9,
+                                                "secondary-micronutrient":  6,
+                                                "dual-chelation":  7,
+                                                "controlled-release":  6
+                                            }
+                             },
+                             {
+                                 "year":  2024,
+                                 "values":  {
+                                                "multi-nutrient":  7,
+                                                "multi-nitrogen":  12,
+                                                "secondary-micronutrient":  5,
+                                                "dual-chelation":  7,
+                                                "controlled-release":  7
+                                            }
+                             },
+                             {
+                                 "year":  2025,
+                                 "values":  {
+                                                "multi-nutrient":  9,
+                                                "multi-nitrogen":  11,
+                                                "secondary-micronutrient":  9,
+                                                "dual-chelation":  13,
+                                                "controlled-release":  5
+                                            }
+                             },
+                             {
+                                 "year":  2026,
+                                 "values":  {
+                                                "multi-nutrient":  14,
+                                                "multi-nitrogen":  11,
+                                                "secondary-micronutrient":  11,
+                                                "dual-chelation":  15,
+                                                "controlled-release":  6
+                                            }
+                             }
+                         ],
+    "topVenues":  [
+                      {
+                          "journal":  "Agronomy",
+                          "count":  12,
+                          "primaryCategories":  [
+                                                    "controlled-release",
+                                                    "dual-chelation",
+                                                    "multi-nitrogen",
+                                                    "secondary-micronutrient"
+                                                ]
+                      },
+                      {
+                          "journal":  "Communications in Soil Science and Plant Analysis",
+                          "count":  11,
+                          "primaryCategories":  [
+                                                    "controlled-release",
+                                                    "dual-chelation",
+                                                    "multi-nitrogen",
+                                                    "secondary-micronutrient"
+                                                ]
+                      },
+                      {
+                          "journal":  "Journal of Plant Nutrition",
+                          "count":  9,
+                          "primaryCategories":  [
+                                                    "dual-chelation",
+                                                    "multi-nitrogen",
+                                                    "multi-nutrient",
+                                                    "secondary-micronutrient"
+                                                ]
+                      },
+                      {
+                          "journal":  "International Journal of Current Microbiology and Applied Sciences",
+                          "count":  8,
+                          "primaryCategories":  [
+                                                    "dual-chelation",
+                                                    "multi-nitrogen",
+                                                    "multi-nutrient",
+                                                    "secondary-micronutrient"
+                                                ]
+                      },
+                      {
+                          "journal":  "Journal of soil science and plant nutrition",
+                          "count":  8,
+                          "primaryCategories":  [
+                                                    "controlled-release",
+                                                    "dual-chelation",
+                                                    "multi-nutrient",
+                                                    "secondary-micronutrient"
+                                                ]
+                      },
+                      {
+                          "journal":  "Frontiers in Plant Science",
+                          "count":  7,
+                          "primaryCategories":  [
+                                                    "multi-nitrogen",
+                                                    "multi-nutrient",
+                                                    "secondary-micronutrient"
+                                                ]
+                      },
+                      {
+                          "journal":  "Plants",
+                          "count":  7,
+                          "primaryCategories":  [
+                                                    "controlled-release",
+                                                    "multi-nutrient",
+                                                    "secondary-micronutrient"
+                                                ]
+                      },
+                      {
+                          "journal":  "The Science of The Total Environment",
+                          "count":  7,
+                          "primaryCategories":  [
+                                                    "controlled-release",
+                                                    "multi-nitrogen",
+                                                    "multi-nutrient",
+                                                    "secondary-micronutrient"
+                                                ]
+                      },
+                      {
+                          "journal":  "Unknown venue",
+                          "count":  7,
+                          "primaryCategories":  [
+                                                    "multi-nitrogen",
+                                                    "multi-nutrient",
+                                                    "secondary-micronutrient"
+                                                ]
+                      },
+                      {
+                          "journal":  "Agronomy Journal",
+                          "count":  6,
+                          "primaryCategories":  [
+                                                    "controlled-release",
+                                                    "dual-chelation",
+                                                    "multi-nitrogen",
+                                                    "secondary-micronutrient"
+                                                ]
+                      },
+                      {
+                          "journal":  "Field Crops Research",
+                          "count":  6,
+                          "primaryCategories":  [
+                                                    "controlled-release",
+                                                    "multi-nitrogen",
+                                                    "secondary-micronutrient"
+                                                ]
+                      },
+                      {
+                          "journal":  "Journal of Soil Sciences and Agricultural Engineering",
+                          "count":  6,
+                          "primaryCategories":  [
+                                                    "dual-chelation",
+                                                    "multi-nitrogen",
+                                                    "secondary-micronutrient"
+                                                ]
+                      },
+                      {
+                          "journal":  "Plant Science Today",
+                          "count":  6,
+                          "primaryCategories":  [
+                                                    "dual-chelation",
+                                                    "multi-nutrient",
+                                                    "secondary-micronutrient"
+                                                ]
+                      },
+                      {
+                          "journal":  "ACS Sustainable Chemistry \u0026 Engineering",
+                          "count":  5,
+                          "primaryCategories":  [
+                                                    "controlled-release",
+                                                    "dual-chelation",
+                                                    "multi-nitrogen"
+                                                ]
+                      },
+                      {
+                          "journal":  "International Journal of Chemical Studies",
+                          "count":  5,
+                          "primaryCategories":  [
+                                                    "dual-chelation",
+                                                    "multi-nutrient",
+                                                    "secondary-micronutrient"
+                                                ]
+                      }
+                  ],
+    "languages":  [
+                      {
+                          "language":  "en",
+                          "count":  478,
+                          "share":  95.2
+                      },
+                      {
+                          "language":  "zh",
+                          "count":  20,
+                          "share":  4
+                      },
+                      {
+                          "language":  "fa",
+                          "count":  3,
+                          "share":  0.6
+                      },
+                      {
+                          "language":  "ru",
+                          "count":  1,
+                          "share":  0.2
+                      }
+                  ],
+    "topicMatrix":  [
+                        {
+                            "topic":  "Agricultural Science and Fertilization",
+                            "total":  344,
+                            "values":  {
+                                           "multi-nutrient":  94,
+                                           "multi-nitrogen":  74,
+                                           "secondary-micronutrient":  67,
+                                           "dual-chelation":  46,
+                                           "controlled-release":  63
+                                       }
+                        },
+                        {
+                            "topic":  "Plant Micronutrient Interactions and Effects",
+                            "total":  150,
+                            "values":  {
+                                           "multi-nutrient":  8,
+                                           "multi-nitrogen":  0,
+                                           "secondary-micronutrient":  68,
+                                           "dual-chelation":  72,
+                                           "controlled-release":  2
+                                       }
+                        },
+                        {
+                            "topic":  "Plant Growth and Agriculture Techniques",
+                            "total":  127,
+                            "values":  {
+                                           "multi-nutrient":  53,
+                                           "multi-nitrogen":  15,
+                                           "secondary-micronutrient":  29,
+                                           "dual-chelation":  23,
+                                           "controlled-release":  7
+                                       }
+                        },
+                        {
+                            "topic":  "Polymer-Based Agricultural Enhancements",
+                            "total":  126,
+                            "values":  {
+                                           "multi-nutrient":  3,
+                                           "multi-nitrogen":  23,
+                                           "secondary-micronutrient":  2,
+                                           "dual-chelation":  3,
+                                           "controlled-release":  95
+                                       }
+                        },
+                        {
+                            "topic":  "Soil Carbon and Nitrogen Dynamics",
+                            "total":  77,
+                            "values":  {
+                                           "multi-nutrient":  8,
+                                           "multi-nitrogen":  38,
+                                           "secondary-micronutrient":  10,
+                                           "dual-chelation":  0,
+                                           "controlled-release":  21
+                                       }
+                        },
+                        {
+                            "topic":  "Crop Yield and Soil Fertility",
+                            "total":  63,
+                            "values":  {
+                                           "multi-nutrient":  26,
+                                           "multi-nitrogen":  21,
+                                           "secondary-micronutrient":  7,
+                                           "dual-chelation":  2,
+                                           "controlled-release":  7
+                                       }
+                        },
+                        {
+                            "topic":  "Microencapsulation and Drying Processes",
+                            "total":  48,
+                            "values":  {
+                                           "multi-nutrient":  0,
+                                           "multi-nitrogen":  2,
+                                           "secondary-micronutrient":  0,
+                                           "dual-chelation":  0,
+                                           "controlled-release":  46
+                                       }
+                        }
+                    ],
+    "queryStats":  [
+                       {
+                           "queryId":  "mnf-balanced",
+                           "categoryId":  "multi-nutrient",
+                           "categoryName":  "多维养分融合技术",
+                           "role":  "core",
+                           "text":  "balanced fertilization nutrient use efficiency",
+                           "rationale":  "对应平衡施肥与养分利用效率。",
+                           "reportedTotal":  360,
+                           "retrieved":  30,
+                           "uniqueWorks":  30
+                       },
+                       {
+                           "queryId":  "mnf-multi",
+                           "categoryId":  "multi-nutrient",
+                           "categoryName":  "多维养分融合技术",
+                           "role":  "core",
+                           "text":  "multi-nutrient fertilizer crop yield",
+                           "rationale":  "对应多养分复合肥料与作物产量。",
+                           "reportedTotal":  597,
+                           "retrieved":  30,
+                           "uniqueWorks":  30
+                       },
+                       {
+                           "queryId":  "mnf-npk-micro",
+                           "categoryId":  "multi-nutrient",
+                           "categoryName":  "多维养分融合技术",
+                           "role":  "core",
+                           "text":  "NPK micronutrient fertilizer nutrient synergy",
+                           "rationale":  "对应大量元素与微量元素的养分协同。",
+                           "reportedTotal":  4,
+                           "retrieved":  4,
+                           "uniqueWorks":  4
+                       },
+                       {
+                           "queryId":  "mnf-integrated",
+                           "categoryId":  "multi-nutrient",
+                           "categoryName":  "多维养分融合技术",
+                           "role":  "mechanism",
+                           "text":  "integrated nutrient management soil fertility",
+                           "rationale":  "补充综合养分管理与土壤肥力的机制与农艺背景。",
+                           "reportedTotal":  2760,
+                           "retrieved":  30,
+                           "uniqueWorks":  30
+                       },
+                       {
+                           "queryId":  "mns-mixed-sources",
+                           "categoryId":  "multi-nitrogen",
+                           "categoryName":  "多氮合一协同技术",
+                           "role":  "core",
+                           "text":  "mixed nitrogen sources ammonium nitrate ratio",
+                           "rationale":  "对应混合氮源及铵硝比例。",
+                           "reportedTotal":  84,
+                           "retrieved":  30,
+                           "uniqueWorks":  30
+                       },
+                       {
+                           "queryId":  "mns-ammonium-nitrate",
+                           "categoryId":  "multi-nitrogen",
+                           "categoryName":  "多氮合一协同技术",
+                           "role":  "core",
+                           "text":  "ammonium nitrate nutrition crop nitrogen use efficiency",
+                           "rationale":  "对应铵硝营养与氮素利用效率。",
+                           "reportedTotal":  102,
+                           "retrieved":  30,
+                           "uniqueWorks":  30
+                       },
+                       {
+                           "queryId":  "mns-uan",
+                           "categoryId":  "multi-nitrogen",
+                           "categoryName":  "多氮合一协同技术",
+                           "role":  "core",
+                           "text":  "urea ammonium nitrate fertilizer crop yield",
+                           "rationale":  "对应尿素硝铵类多形态氮产品。",
+                           "reportedTotal":  371,
+                           "retrieved":  30,
+                           "uniqueWorks":  30
+                       },
+                       {
+                           "queryId":  "mns-eef",
+                           "categoryId":  "multi-nitrogen",
+                           "categoryName":  "多氮合一协同技术",
+                           "role":  "mechanism",
+                           "text":  "enhanced efficiency nitrogen fertilizer nitrification inhibitor",
+                           "rationale":  "补充增强效率氮肥与硝化抑制机制。",
+                           "reportedTotal":  292,
+                           "retrieved":  30,
+                           "uniqueWorks":  30
+                       },
+                       {
+                           "queryId":  "smn-micronutrient",
+                           "categoryId":  "secondary-micronutrient",
+                           "categoryName":  "中微元素协同技术",
+                           "role":  "core",
+                           "text":  "micronutrient fertilization zinc iron biofortification",
+                           "rationale":  "对应微量元素施肥、铁锌供给与生物强化。",
+                           "reportedTotal":  69,
+                           "retrieved":  30,
+                           "uniqueWorks":  30
+                       },
+                       {
+                           "queryId":  "smn-secondary",
+                           "categoryId":  "secondary-micronutrient",
+                           "categoryName":  "中微元素协同技术",
+                           "role":  "core",
+                           "text":  "secondary and micronutrient fertilizer crop nutrient interaction",
+                           "rationale":  "对应中微量元素肥料及养分互作。",
+                           "reportedTotal":  14,
+                           "retrieved":  14,
+                           "uniqueWorks":  14
+                       },
+                       {
+                           "queryId":  "smn-b-zn-fe-mn",
+                           "categoryId":  "secondary-micronutrient",
+                           "categoryName":  "中微元素协同技术",
+                           "role":  "core",
+                           "text":  "boron zinc iron manganese interaction plant nutrition",
+                           "rationale":  "对应多种微量元素间的协同与拮抗。",
+                           "reportedTotal":  21,
+                           "retrieved":  21,
+                           "uniqueWorks":  21
+                       },
+                       {
+                           "queryId":  "smn-availability",
+                           "categoryId":  "secondary-micronutrient",
+                           "categoryName":  "中微元素协同技术",
+                           "role":  "mechanism",
+                           "text":  "soil micronutrient availability fertilizer uptake",
+                           "rationale":  "补充土壤有效性、根系吸收与肥料效应的机制背景。",
+                           "reportedTotal":  455,
+                           "retrieved":  30,
+                           "uniqueWorks":  30
+                       },
+                       {
+                           "queryId":  "dch-chelated",
+                           "categoryId":  "dual-chelation",
+                           "categoryName":  "双重螯合增效技术",
+                           "role":  "core",
+                           "text":  "chelated micronutrient fertilizer iron zinc",
+                           "rationale":  "对应铁锌螯合肥料及微量元素供给。",
+                           "reportedTotal":  60,
+                           "retrieved":  30,
+                           "uniqueWorks":  30
+                       },
+                       {
+                           "queryId":  "dch-eddha",
+                           "categoryId":  "dual-chelation",
+                           "categoryName":  "双重螯合增效技术",
+                           "role":  "core",
+                           "text":  "EDDHA iron chelate fertilizer",
+                           "rationale":  "对应高稳定性铁螯合剂 EDDHA。",
+                           "reportedTotal":  63,
+                           "retrieved":  30,
+                           "uniqueWorks":  30
+                       },
+                       {
+                           "queryId":  "dch-amino-acid",
+                           "categoryId":  "dual-chelation",
+                           "categoryName":  "双重螯合增效技术",
+                           "role":  "core",
+                           "text":  "amino acid chelated fertilizer micronutrient",
+                           "rationale":  "对应氨基酸螯合微量元素肥料。",
+                           "reportedTotal":  35,
+                           "retrieved":  30,
+                           "uniqueWorks":  30
+                       },
+                       {
+                           "queryId":  "dch-complexation",
+                           "categoryId":  "dual-chelation",
+                           "categoryName":  "双重螯合增效技术",
+                           "role":  "mechanism",
+                           "text":  "organic ligand complexation micronutrient bioavailability soil",
+                           "rationale":  "补充有机配体络合、土壤有效性与生物可利用性机制。",
+                           "reportedTotal":  7,
+                           "retrieved":  7,
+                           "uniqueWorks":  7
+                       },
+                       {
+                           "queryId":  "crf-kinetics",
+                           "categoryId":  "controlled-release",
+                           "categoryName":  "速效长效增效技术",
+                           "role":  "core",
+                           "text":  "controlled release fertilizer nutrient release kinetics",
+                           "rationale":  "对应控释肥料及养分释放动力学。",
+                           "reportedTotal":  196,
+                           "retrieved":  30,
+                           "uniqueWorks":  30
+                       },
+                       {
+                           "queryId":  "crf-coated-urea",
+                           "categoryId":  "controlled-release",
+                           "categoryName":  "速效长效增效技术",
+                           "role":  "core",
+                           "text":  "polymer coated slow release fertilizer urea",
+                           "rationale":  "对应聚合物包膜缓释尿素。",
+                           "reportedTotal":  155,
+                           "retrieved":  30,
+                           "uniqueWorks":  30
+                       },
+                       {
+                           "queryId":  "crf-fast-slow",
+                           "categoryId":  "controlled-release",
+                           "categoryName":  "速效长效增效技术",
+                           "role":  "core",
+                           "text":  "water soluble controlled release nitrogen fertilizer",
+                           "rationale":  "对应水溶速效与控释氮素的组合供给。",
+                           "reportedTotal":  136,
+                           "retrieved":  30,
+                           "uniqueWorks":  30
+                       },
+                       {
+                           "queryId":  "crf-inhibitor",
+                           "categoryId":  "controlled-release",
+                           "categoryName":  "速效长效增效技术",
+                           "role":  "mechanism",
+                           "text":  "urease nitrification inhibitor fertilizer release",
+                           "rationale":  "补充脲酶/硝化抑制与氮素释放调控机制。",
+                           "reportedTotal":  116,
+                           "retrieved":  30,
+                           "uniqueWorks":  30
+                       }
+                   ],
+    "topWorksByVelocity":  [
+                               {
+                                   "openalexId":  "W2002667018",
+                                   "title":  "Review on materials \u0026 methods to produce controlled release coated urea fertilizer",
+                                   "publicationYear":  2014,
+                                   "citedByCount":  1165,
+                                   "citationVelocity":  89.62,
+                                   "primaryCategory":  "controlled-release",
+                                   "journal":  "Journal of Controlled Release"
+                               },
+                               {
+                                   "openalexId":  "W2810326469",
+                                   "title":  "Soil Microbial Resources for Improving Fertilizers Efficiency in an Integrated Plant Nutrient Management System",
+                                   "publicationYear":  2018,
+                                   "citedByCount":  772,
+                                   "citationVelocity":  85.78,
+                                   "primaryCategory":  "multi-nutrient",
+                                   "journal":  "Frontiers in Microbiology"
+                               },
+                               {
+                                   "openalexId":  "W3175672547",
+                                   "title":  "Interactions of Silicon With Essential and Beneficial Elements in Plants",
+                                   "publicationYear":  2021,
+                                   "citedByCount":  448,
+                                   "citationVelocity":  74.67,
+                                   "primaryCategory":  "secondary-micronutrient",
+                                   "journal":  "Frontiers in Plant Science"
+                               },
+                               {
+                                   "openalexId":  "W2512282638",
+                                   "title":  "Ammonia volatilization from synthetic fertilizers and its mitigation strategies: A global synthesis",
+                                   "publicationYear":  2016,
+                                   "citedByCount":  792,
+                                   "citationVelocity":  72,
+                                   "primaryCategory":  "controlled-release",
+                                   "journal":  "Agriculture Ecosystems \u0026 Environment"
+                               },
+                               {
+                                   "openalexId":  "W4388071721",
+                                   "title":  "Release Kinetic Models and Release Mechanisms of Controlled-Release and Slow-Release Fertilizers",
+                                   "publicationYear":  2023,
+                                   "citedByCount":  237,
+                                   "citationVelocity":  59.25,
+                                   "primaryCategory":  "controlled-release",
+                                   "journal":  "ACS Agricultural Science \u0026 Technology"
+                               },
+                               {
+                                   "openalexId":  "W2907753077",
+                                   "title":  "Aminochelates in plant nutrition: a review",
+                                   "publicationYear":  2018,
+                                   "citedByCount":  474,
+                                   "citationVelocity":  52.67,
+                                   "primaryCategory":  "dual-chelation",
+                                   "journal":  "Journal of Plant Nutrition"
+                               },
+                               {
+                                   "openalexId":  "W4393322388",
+                                   "title":  "Plant Nitrogen Metabolism: Balancing Resilience to Nutritional Stress and Abiotic Challenges",
+                                   "publicationYear":  2024,
+                                   "citedByCount":  154,
+                                   "citationVelocity":  51.33,
+                                   "primaryCategory":  "multi-nitrogen",
+                                   "journal":  "Phyton"
+                               },
+                               {
+                                   "openalexId":  "W2998003155",
+                                   "title":  "Controlled release micronutrient fertilizers for precision agriculture – A review",
+                                   "publicationYear":  2019,
+                                   "citedByCount":  345,
+                                   "citationVelocity":  43.12,
+                                   "primaryCategory":  "controlled-release",
+                                   "journal":  "The Science of The Total Environment"
+                               },
+                               {
+                                   "openalexId":  "W2340432050",
+                                   "title":  "Preparation and characterization of slow-release fertilizer encapsulated by starch-based superabsorbent polymer",
+                                   "publicationYear":  2016,
+                                   "citedByCount":  469,
+                                   "citationVelocity":  42.64,
+                                   "primaryCategory":  "controlled-release",
+                                   "journal":  "Carbohydrate Polymers"
+                               },
+                               {
+                                   "openalexId":  "W4391647594",
+                                   "title":  "Biopolymer-based slow/controlled-release fertilizer (SRF/CRF): Nutrient release mechanism and agricultural sustainability",
+                                   "publicationYear":  2024,
+                                   "citedByCount":  114,
+                                   "citationVelocity":  38,
+                                   "primaryCategory":  "controlled-release",
+                                   "journal":  "Journal of environmental chemical engineering"
+                               }
+                           ],
+    "indicators":  {
+                       "citationVelocity":  "cited_by_count / max(1, snapshotYear - publication_year + 1)",
+                       "openAccessShare":  "OpenAlex is_oa=true / matched works",
+                       "primaryCategory":  "Highest matched query relevance_score; taxonomy order breaks ties"
+                   }
+}

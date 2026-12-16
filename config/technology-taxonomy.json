@@ -1,0 +1,192 @@
+{
+  "project": {
+    "title": "迪斯科肥料五大增效技术的文献证据图谱",
+    "shortTitle": "Fertilizer Evidence Atlas",
+    "snapshotDate": "2026-12-16",
+    "source": "OpenAlex Works API",
+    "description": "以五个行业技术名称为检索透镜，构建可追溯、可复现的文献库与定量证据图谱。行业名称与研究代理概念不等同。"
+  },
+  "filters": {
+    "fromDate": "2010-01-01",
+    "toDate": "2026-12-31",
+    "types": ["article", "review"],
+    "perPage": 30
+  },
+  "categories": [
+    {
+      "id": "multi-nutrient",
+      "name": "多维养分融合技术",
+      "shortName": "多维养分融合",
+      "englishName": "Multi-nutrient integration",
+      "color": "#24806b",
+      "definition": "以作物养分需求为中心，研究大量、中量与微量元素的平衡配置、复合供给及综合养分管理。",
+      "boundary": "不以氮源形态或单一微量元素螯合为核心；这些内容分别归入多氮、中微与螯合透镜。",
+      "queries": [
+        {
+          "id": "mnf-balanced",
+          "text": "balanced fertilization nutrient use efficiency",
+          "role": "core",
+          "rationale": "对应平衡施肥与养分利用效率。"
+        },
+        {
+          "id": "mnf-multi",
+          "text": "multi-nutrient fertilizer crop yield",
+          "role": "core",
+          "rationale": "对应多养分复合肥料与作物产量。"
+        },
+        {
+          "id": "mnf-npk-micro",
+          "text": "NPK micronutrient fertilizer nutrient synergy",
+          "role": "core",
+          "rationale": "对应大量元素与微量元素的养分协同。"
+        },
+        {
+          "id": "mnf-integrated",
+          "text": "integrated nutrient management soil fertility",
+          "role": "mechanism",
+          "rationale": "补充综合养分管理与土壤肥力的机制与农艺背景。"
+        }
+      ]
+    },
+    {
+      "id": "multi-nitrogen",
+      "name": "多氮合一协同技术",
+      "shortName": "多氮合一协同",
+      "englishName": "Multi-nitrogen synergy",
+      "color": "#2f6fa3",
+      "definition": "研究不同氮形态与供氮模式的配合，包括铵态氮、硝态氮、酰胺态氮及其比例、转运吸收和利用效率。",
+      "boundary": "仅以总施氮量评价效果的研究不算直接命中；增强效率氮肥机制作为相邻证据单列。",
+      "queries": [
+        {
+          "id": "mns-mixed-sources",
+          "text": "mixed nitrogen sources ammonium nitrate ratio",
+          "role": "core",
+          "rationale": "对应混合氮源及铵硝比例。"
+        },
+        {
+          "id": "mns-ammonium-nitrate",
+          "text": "ammonium nitrate nutrition crop nitrogen use efficiency",
+          "role": "core",
+          "rationale": "对应铵硝营养与氮素利用效率。"
+        },
+        {
+          "id": "mns-uan",
+          "text": "urea ammonium nitrate fertilizer crop yield",
+          "role": "core",
+          "rationale": "对应尿素硝铵类多形态氮产品。"
+        },
+        {
+          "id": "mns-eef",
+          "text": "enhanced efficiency nitrogen fertilizer nitrification inhibitor",
+          "role": "mechanism",
+          "rationale": "补充增强效率氮肥与硝化抑制机制。"
+        }
+      ]
+    },
+    {
+      "id": "secondary-micronutrient",
+      "name": "中微元素协同技术",
+      "shortName": "中微元素协同",
+      "englishName": "Secondary and micronutrient synergy",
+      "color": "#b88016",
+      "definition": "研究钙、镁、硫等中量元素与铁、锌、硼、锰等微量元素的供给、吸收、拮抗、互补及生物强化。",
+      "boundary": "以有机配体或螯合态稳定性为核心的研究归入双重螯合透镜。",
+      "queries": [
+        {
+          "id": "smn-micronutrient",
+          "text": "micronutrient fertilization zinc iron biofortification",
+          "role": "core",
+          "rationale": "对应微量元素施肥、铁锌供给与生物强化。"
+        },
+        {
+          "id": "smn-secondary",
+          "text": "secondary and micronutrient fertilizer crop nutrient interaction",
+          "role": "core",
+          "rationale": "对应中微量元素肥料及养分互作。"
+        },
+        {
+          "id": "smn-b-zn-fe-mn",
+          "text": "boron zinc iron manganese interaction plant nutrition",
+          "role": "core",
+          "rationale": "对应多种微量元素间的协同与拮抗。"
+        },
+        {
+          "id": "smn-availability",
+          "text": "soil micronutrient availability fertilizer uptake",
+          "role": "mechanism",
+          "rationale": "补充土壤有效性、根系吸收与肥料效应的机制背景。"
+        }
+      ]
+    },
+    {
+      "id": "dual-chelation",
+      "name": "双重螯合增效技术",
+      "shortName": "双重螯合增效",
+      "englishName": "Chelation-enhanced nutrition",
+      "color": "#8a4e86",
+      "definition": "研究金属营养元素与有机配体形成的螯合物、稳定性、有效性及向作物转运，包括合成与天然配体。",
+      "boundary": "“双重螯合”未见统一学术定义；本透镜以螯合肥料、铁螯合物和氨基酸螯合等可检索概念为代理，不假定企业配方包含两种特定配体。",
+      "queries": [
+        {
+          "id": "dch-chelated",
+          "text": "chelated micronutrient fertilizer iron zinc",
+          "role": "core",
+          "rationale": "对应铁锌螯合肥料及微量元素供给。"
+        },
+        {
+          "id": "dch-eddha",
+          "text": "EDDHA iron chelate fertilizer",
+          "role": "core",
+          "rationale": "对应高稳定性铁螯合剂 EDDHA。"
+        },
+        {
+          "id": "dch-amino-acid",
+          "text": "amino acid chelated fertilizer micronutrient",
+          "role": "core",
+          "rationale": "对应氨基酸螯合微量元素肥料。"
+        },
+        {
+          "id": "dch-complexation",
+          "text": "organic ligand complexation micronutrient bioavailability soil",
+          "role": "mechanism",
+          "rationale": "补充有机配体络合、土壤有效性与生物可利用性机制。"
+        }
+      ]
+    },
+    {
+      "id": "controlled-release",
+      "name": "速效长效增效技术",
+      "shortName": "速效长效增效",
+      "englishName": "Fast-plus-slow nutrient supply",
+      "color": "#c65336",
+      "definition": "研究速效养分与缓控释、包膜或抑制剂调控的持续供肥相结合，关注释放动力学、养分同步与利用效率。",
+      "boundary": "“速效+长效”的商业表述被映射为控释/缓释、水溶性与增强效率氮肥文献；不能据此判断某具体产品同时具备这些释放特性。",
+      "queries": [
+        {
+          "id": "crf-kinetics",
+          "text": "controlled release fertilizer nutrient release kinetics",
+          "role": "core",
+          "rationale": "对应控释肥料及养分释放动力学。"
+        },
+        {
+          "id": "crf-coated-urea",
+          "text": "polymer coated slow release fertilizer urea",
+          "role": "core",
+          "rationale": "对应聚合物包膜缓释尿素。"
+        },
+        {
+          "id": "crf-fast-slow",
+          "text": "water soluble controlled release nitrogen fertilizer",
+          "role": "core",
+          "rationale": "对应水溶速效与控释氮素的组合供给。"
+        },
+        {
+          "id": "crf-inhibitor",
+          "text": "urease nitrification inhibitor fertilizer release",
+          "role": "mechanism",
+          "rationale": "补充脲酶/硝化抑制与氮素释放调控机制。"
+        }
+      ]
+    }
+  ]
+}

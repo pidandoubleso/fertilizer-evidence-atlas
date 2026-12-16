@@ -1,0 +1,4 @@
+interface:
+  display_name: Fertilizer Evidence Atlas
+  short_description: Build and validate the five-technology literature landscape.
+  default_prompt: Use the Fertilizer Evidence Atlas workflow to refresh the OpenAlex corpus, run quality checks, and rebuild the dashboard data.
